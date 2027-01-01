@@ -236,7 +236,9 @@ section.page{padding-block:80px;border-top:1px solid var(--line)}
 .c-left{display:flex;flex-direction:column}
 .c-left .lead{margin-bottom:24px}
 .reach{display:grid;grid-template-columns:repeat(2,172px) minmax(0,1fr);gap:12px;margin-top:auto}
-.reach-card{grid-column:3;grid-row:1/3;display:flex;flex-direction:column;gap:14px;padding:18px;border-radius:18px;background:var(--soft);border:1px solid var(--line);min-width:0}
+.reach-row.wide{grid-column:1/3;aspect-ratio:auto;flex-direction:row;align-items:center;justify-content:flex-start;gap:14px;padding:14px 16px}
+.reach-row.wide .r-txt{flex:1}
+.reach-card{grid-column:3;grid-row:1/4;display:flex;flex-direction:column;gap:14px;padding:18px;border-radius:18px;background:var(--soft);border:1px solid var(--line);min-width:0}
 .rc-label{display:flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);font-weight:500}
 .rc-label i{width:8px;height:8px;border-radius:50%;background:var(--mark);box-shadow:0 0 0 4px color-mix(in srgb,var(--mark) 25%,transparent)}
 .reach-card ul{display:grid;gap:9px}
@@ -302,7 +304,7 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.82rem;font-family:v
   .about-right{order:-1}
 }
 @media (max-width:560px){
-  .reach{grid-template-columns:repeat(2,minmax(0,1fr))}.reach-card{grid-column:1/-1;grid-row:auto}
+  .reach{grid-template-columns:repeat(2,minmax(0,1fr))}.reach-row.wide{grid-column:1/-1}.reach-card{grid-column:1/-1;grid-row:auto}
   .reach{gap:10px}.reach-row{padding:14px;border-radius:16px}.r-txt b{font-size:.84rem}.r-ico{width:38px;height:38px}
   .pin .lbl{font-size:.68rem}.pin .lbl b{font-size:.66rem}.pin .now{font-size:.56rem;padding:1px 6px}
   .map{margin-bottom:14px}
@@ -551,6 +553,11 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:.82rem;font-family:v
         <a class="reach-row" href="https://github.com/Yuvaraj-DataAnalyst" target="_blank" rel="noopener">
           <span class="r-top"><span class="r-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 7v10M18 10c0 4-4 5-9 7"/></svg></span><svg class="r-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
           <span class="r-txt"><small>GitHub</small><b>Yuvaraj-DataAnalyst</b></span>
+        </a>
+        <a class="reach-row wide" href="https://topmate.io/yuvaraj_m2/" target="_blank" rel="noopener">
+          <span class="r-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+          <span class="r-txt"><small>Topmate</small><b>Book a 1:1 session</b></span>
+          <svg class="r-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
         </a>
         <aside class="reach-card" aria-label="Availability">
           <p class="rc-label"><i></i>Open to</p>
